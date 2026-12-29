@@ -1,3 +1,3 @@
-# Documentation
+# docs
 
-Project documentation goes here.
+Project documentation and notes.
